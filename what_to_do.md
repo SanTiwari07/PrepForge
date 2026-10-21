@@ -1061,7 +1061,6 @@ Depends on: nothing.
 - [x] (PARTIAL: Prettier not installed; Playwright 1.64 + axe added in session 3) Add dependencies: react-router-dom, zustand, lucide-react, marked, highlight.js, sql.js; dev: vitest, @testing-library/react, jsdom, playwright, eslint (+ typescript-eslint, react-hooks, jsx-a11y), prettier, tsx
 - [x] (`validate:content` runs inside `npm test`; `build:index` added in session 3) Scripts: `dev`, `build`, `preview`, `typecheck`, `lint`, `test`, `test:e2e`, `validate:content`, `verify:code`, `check:links`, `build:problems`
 - [x] `src/styles/tokens.css` from DESIGN.md with the Section 10 adaptations (contrast-checked)
-- [x] `.claude/launch.json` for the preview server (dev on port 5173)
 - [x] A short `README.md` (run, build, data storage, limitations), pointing to this file
 
 **Acceptance:** `npm run build`, `typecheck`, `lint` and `test` (with one trivial test) all pass; the app renders "PrepForge" at `/`.
