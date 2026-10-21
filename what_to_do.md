@@ -141,7 +141,7 @@ dependencies.
 | Code highlighting | **highlight.js core** with only: cpp, java, sql, bash, yaml, dockerfile, json, python, ini, plaintext | Small bundle; server-free. |
 | SQL sandbox | **sql.js (SQLite compiled to WASM)**, lazy-loaded, run inside a **Web Worker** with a hard timeout (terminate the worker after 3 s) | Real execution, fully sandboxed in the browser, no server. Datasets are re-created from seed SQL on every run, so the learner cannot corrupt them. Copy `sql-wasm.wasm` into `public/`. **Dialect caveat:** SQLite, not MySQL. Exercises use portable SQL; MySQL-specific functions (`DATEDIFF`, `DATE_ADD`, `IFNULL` vs `COALESCE`, `LIMIT x,y`) are taught with explicit dialect notes. |
 | DSA code execution | **None in v1.** The coach plus self-reported outcome, with a link to LeetCode to submit | Running C++/Java in the browser is not feasible at reasonable size. Optional Phase 11: Judge0 (self-hosted, or the RapidAPI tier, which is **paid**) behind a serverless proxy, clearly labelled. |
-| AI coach | **None in v1.** A deterministic, content-driven coach | Optional Phase 11: a serverless proxy (Netlify/Vercel function) calling the Claude API with the key held **server-side only**. The app must remain fully usable with the proxy absent. Never put an API key in client code or localStorage. |
+| AI coach | **None in v1.** A deterministic, content-driven coach | Optional Phase 11: a serverless proxy (Netlify/Vercel function) calling a hosted LLM API with the key held **server-side only**. The app must remain fully usable with the proxy absent. Never put an API key in client code or localStorage. |
 | Charts | **Hand-written SVG components** (horizontal bar, stacked bar, sparkline, heatmap calendar, progress ring) | No chart library. Every chart needs a purpose and a text equivalent. |
 | Search | **In-house in-memory index** over titles, tags, topic names and MCQ stems | Upgrade to `minisearch` only if search quality is poor. |
 | Unit / component tests | **Vitest + @testing-library/react + jsdom** | Engines (revision, mastery, readiness, scoring, plan) must have unit tests. |
@@ -1213,7 +1213,7 @@ Depends on: everything shipped.
 
 ### Phase 11: Optional integrations (P2, all optional; the app must work without them)
 
-- [ ] (BLOCKED: requires an API key and a server-side proxy; adds cost) AI coach via the Claude API behind a serverless function. Guiding questions, reasoning review, incremental hints. Key server-side only.
+- [ ] (BLOCKED: requires an API key and a server-side proxy; adds cost) AI coach via a hosted LLM API behind a serverless function. Guiding questions, reasoning review, incremental hints. Key server-side only.
 - [ ] (BLOCKED: requires self-hosting or a paid API) Real C++/Java execution via Judge0
 - [ ] (P2) Cloud sync (e.g., Supabase) for cross-device progress
 - [ ] (P2) Dark mode (tokens already structured for it)
