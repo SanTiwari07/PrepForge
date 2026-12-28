@@ -14,6 +14,7 @@
 </p>
 
 <p align="center">
+  <a href="#watch-the-demo">Watch the demo</a> ·
   <a href="#try-it-now">Try it now</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#what-is-inside">What is inside</a> ·
@@ -27,6 +28,12 @@
 | 180 | 1,235 | 417 | 120 | 125 |
 |:---:|:---:|:---:|:---:|:---:|
 | [lessons](https://www.prepforge.duckdns.org/learn), all free | [questions](https://www.prepforge.duckdns.org/practice/mcq), each explained | [coding problems](https://www.prepforge.duckdns.org/problems), 279 with our own walkthroughs | [SQL exercises](https://www.prepforge.duckdns.org/sql/lab), graded in the browser | [drills](https://www.prepforge.duckdns.org/practice/patterns) in spotting the right method |
+
+## Watch the demo
+
+<p align="center"><a href="https://www.youtube.com/watch?v=zHilFU_GUcI"><img src="docs/media/demo-video.jpg" alt="Watch the PrepForge demo on YouTube, 1 minute 58 seconds. PrepForge on a laptop and two phones." width="820"></a></p>
+
+<p align="center"><sub>Opens on YouTube. The video shows an earlier planned price; the current ones are in <a href="#plans-and-prices">Plans and prices</a>.</sub></p>
 
 ## Try it now
 
