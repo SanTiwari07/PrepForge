@@ -18,6 +18,7 @@
   <a href="#how-it-works">How it works</a> ·
   <a href="#what-is-inside">What is inside</a> ·
   <a href="#plans-and-prices">Prices</a> ·
+  <a href="#built-for-every-country">Worldwide</a> ·
   <a href="#business-model">Business model</a> ·
   <a href="#roadmap">Roadmap</a> ·
   <a href="#run-it-yourself">Run it yourself</a>
@@ -110,7 +111,7 @@ Real questions from the app. Pick your answer before you open each one.
 
 - **Fewer doors are open.** Twelve large technology companies hire about **35 graduates for every 100** they hired in 2019 ([SignalFire, 2026](https://www.signalfire.com/blog/signalfire-state-of-talent-report-2026)).
 - **A computer science degree is not enough.** **7.0%** of recent US computer science graduates are unemployed. Across all subjects it is 4.2% ([New York Fed, 2024 data](https://www.newyorkfed.org/research/college-labor-market#--:explore:outcomes-by-major)).
-- **Skills don't match the job.** Only **30%** of Vietnam's technology graduates met what employers asked for in 2023 ([TopDev, via VnEconomy](https://en.vneconomy.vn/vietnam-forecast-to-be-short-of-150-000-tech-workers-annually.htm)).
+- **Skills don't match the job.** In Vietnam, for example, only **30%** of technology graduates met what employers asked for in 2023 ([TopDev, via VnEconomy](https://en.vneconomy.vn/vietnam-forecast-to-be-short-of-150-000-tech-workers-annually.htm)).
 
 ## Why studying harder is not enough
 
@@ -157,31 +158,42 @@ flowchart LR
 
 ### See the real app
 
-Open any recording. The learner and all progress shown are sample data.
+Click any recording to open that screen and try it yourself.
 
-<details open>
-<summary><b>Today's plan, with a reason for every task</b></summary>
-<br>
-<p align="center"><img src="docs/media/plan.gif" alt="The dashboard shows today's plan, topics due for revision, and readiness scores with the evidence behind each one." width="820"></p>
-</details>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://www.prepforge.duckdns.org/learn/dsa/dsa.sliding-window"><img src="docs/media/lesson.gif" alt="A sliding window lesson, then a question. After a wrong answer the app explains why each option is right or wrong." width="100%"></a><br>
+<b>Learn.</b> A short lesson, then a question that explains every option
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://www.prepforge.duckdns.org/plan"><img src="docs/media/plan.gif" alt="The dashboard shows today's plan, topics due for revision, and readiness scores with the evidence behind each one." width="100%"></a><br>
+<b>Plan.</b> Today's tasks, each with a reason, and your readiness
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://www.prepforge.duckdns.org/sql/exercises/sql-manager-names"><img src="docs/media/sql.gif" alt="A wrong SQL query returns 7 rows instead of 10. After changing JOIN to LEFT JOIN it passes on every dataset." width="100%"></a><br>
+<b>Practise.</b> A wrong SQL query, caught and fixed
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://www.prepforge.duckdns.org/oa"><img src="docs/media/test.gif" alt="A timed test of 15 questions. The clock counts down while answers are saved and the question grid fills in." width="100%"></a><br>
+<b>Test.</b> A timed test with a clock, saved as you go
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://www.prepforge.duckdns.org/revision"><img src="docs/media/mobile.gif" alt="Three phones: today's plan, answering a question with an explanation, and a revision session." width="100%"></a><br>
+<b>Revise.</b> The same app on a phone
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://www.prepforge.duckdns.org/tools/bplus"><img src="docs/media/tree.gif" alt="Adding keys to a B+ tree makes it split into two levels." width="100%"></a><br>
+<b>Explore.</b> A B+ tree that splits as you add keys
+</td>
+</tr>
+</table>
 
-<details>
-<summary><b>A wrong SQL query, caught and fixed</b></summary>
-<br>
-<p align="center"><img src="docs/media/sql.gif" alt="A wrong SQL query returns 7 rows instead of 10. After changing JOIN to LEFT JOIN it passes on every dataset." width="820"></p>
-</details>
-
-<details>
-<summary><b>The same app on a phone</b></summary>
-<br>
-<p align="center"><img src="docs/media/mobile.gif" alt="Three phones: today's plan, answering a question with an explanation, and a revision session." width="820"></p>
-</details>
-
-<details>
-<summary><b>A B+ tree that splits as you add keys</b></summary>
-<br>
-<p align="center"><img src="docs/media/tree.gif" alt="Adding keys to a B+ tree makes it split into two levels." width="820"></p>
-</details>
+<sub>Real recordings. The learner and all progress shown are sample data.</sub>
 
 ## What is inside
 
@@ -309,29 +321,37 @@ Open any recording. The learner and all progress shown are sample data.
 
 <sub>List prices checked in December 2026 (LeetCode: October). Sale prices seen: NeetCode $95.20, AlgoExpert $59.</sub>
 
-## Business model
+## Built for every country
 
-Two customers pay. **Learners** buy Pro when they start applying and need to know whether they are ready. **Colleges** buy Campus to see who is ready, and who needs help, before recruiters arrive. A learner who succeeds gets a job and stops paying. A college has a new final-year class every year.
+Data structures, SQL and system design are asked in software interviews all over the world, so one set of lessons can serve learners everywhere. It is free to learn in any country, and it works on a laptop or a phone.
 
-We will never sell learners' data, run adverts or take money for promising a job. No one can pay to change a score.
+<p align="center"><img src="docs/media/deck/market.webp" alt="A world map. 850,000 graduates a year in three places to start: the United States 108,503, the European Union 223,623 and India about 520,000. First pilots in Vietnam and India." width="100%"></p>
+
+- **Prices follow local income.** Pro is $39 a year, from $12 where incomes are lower.
+- **A new country is quick to add.** It reuses the same lessons and tests. What changes is the price, the language and the colleges we work with.
+- **We plan to sell online everywhere.** Paddle would handle payments and sales tax, so a new country needs no local company at the start.
 
 <details>
-<summary><b>Who needs it: 850,000 graduates a year, in three places to start</b></summary>
+<summary><b>The numbers behind the map</b></summary>
 <br>
-
-<img src="docs/media/deck/market.webp" alt="850,000 graduates a year in three places to start: India about 520,000, the European Union 223,623 and the United States 108,503. First pilots in Vietnam and India." width="100%">
 
 | Where we start | Graduates a year | Source |
 |---|---:|---|
-| India | about 520,000 | Our estimate from AISHE 2023–24 |
-| European Union | 223,623 | [Eurostat, 2024](https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_grad02/default/table) |
 | United States | 108,503 | [NCES, 2021–22](https://nces.ed.gov/programs/digest/d23/tables/dt23_318.20.asp) |
+| European Union | 223,623 | [Eurostat, 2024](https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_grad02/default/table) |
+| India | about 520,000 | Our estimate from AISHE 2023–24 |
 
 - **$38 million a year** if they all subscribed for the two years they prepare. That is a ceiling for these three places, not a forecast.
 - **48.4 million developers** work worldwide, and face these interviews again when they change jobs ([SlashData, 2025](https://www.slashdata.co/research/developer-population)).
 - **$2.8 billion to $5.03 billion** is the forecast growth of interview preparation tools for all professions, 2025 to 2030 ([Business Research Company, 2026](https://www.thebusinessresearchcompany.com/report/interview-preparation-tool-market-report)).
 
 </details>
+
+## Business model
+
+Two customers pay. **Learners** buy Pro when they start applying and need to know whether they are ready. **Colleges** buy Campus to see who is ready, and who needs help, before recruiters arrive. A learner who succeeds gets a job and stops paying. A college has a new final-year class every year.
+
+We will never sell learners' data, run adverts or take money for promising a job. No one can pay to change a score.
 
 <details>
 <summary><b>What we would earn from each sale</b></summary>
@@ -359,12 +379,12 @@ We will never sell learners' data, run adverts or take money for promising a job
 
 Paid adverts don't work at these prices, so growth has to come from channels that cost time, not money.
 
-1. **Colleges come first.** At typical rates, 100 free learners in India would leave us about $7. The same 100 students in a paying college would leave us $437.
+1. **Colleges come first.** If 0.7% of free learners buy Pro at $12, 100 of them would leave us about $7. The same 100 students in a paying college would leave us $437.
 2. **Search.** Each of the 180 lessons and 279 walkthroughs can answer a question students already type into Google.
 3. **Student leads.** One student in each college runs a weekly timed test for classmates, and gets Pro free.
 4. **Shareable results.** A learner can post their readiness report, with the evidence behind it, when they apply for jobs.
 
-**The hardest number in the plan:** 1,000 paying learners takes about 48,000 free learners if 2.1% pay, or 143,000 at the 0.7% typical of India and Southeast Asia ([RevenueCat, 2026](https://www.revenuecat.com/state-of-subscription-apps)).
+**The hardest number in the plan:** 1,000 paying learners takes about 48,000 free learners if 2.1% pay, or 143,000 at the lowest regional rate, 0.7% ([RevenueCat, 2026](https://www.revenuecat.com/state-of-subscription-apps)).
 
 </details>
 
@@ -402,8 +422,8 @@ The first two exist in the product today. The other two must be earned.
 | When | What we build | Goal |
 |---|---|---|
 | **Now** | 180 lessons, daily plan, SQL lab, timed tests, revision and readiness | Live, and free |
-| **January to March 2027** | Payments, and running C++ and Java. Pilot with 100 students at two colleges, one in India and one in Vietnam | 40 still active after four weeks, 5 who pay |
-| **April to September 2027** | Vietnamese version and college dashboards | 1,000 paying learners |
+| **January to March 2027** | Payments, and running C++ and Java. Pilot with 100 students at two colleges in two countries | 40 still active after four weeks, 5 who pay |
+| **April to September 2027** | First translated version (Vietnamese) and college dashboards | 1,000 paying learners |
 | **To 2028** | More job tracks and languages | Five countries |
 
 ## What is not proven yet
