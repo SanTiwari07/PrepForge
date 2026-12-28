@@ -31,7 +31,7 @@
 
 ## Watch the demo
 
-<p align="center"><a href="https://www.youtube.com/watch?v=hHFkcp5uy60"><img src="docs/media/demo-video.jpg" alt="Watch the PrepForge demo on YouTube, 1 minute 58 seconds. PrepForge on a laptop and two phones." width="820"></a></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=He8rLUFLYL0"><img src="docs/media/demo-video.jpg" alt="Watch the PrepForge demo on YouTube, 1 minute 58 seconds. PrepForge on a laptop and two phones." width="820"></a></p>
 
 <p align="center"><sub>Opens on YouTube. Prices in the video are planned; see <a href="#plans-and-prices">Plans and prices</a>.</sub></p>
 
