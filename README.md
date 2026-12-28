@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://prep-forge-omega.vercel.app"><img src="docs/media/hero.png" alt="PrepForge on a laptop and a phone. Know what to study next. See how ready you are." width="100%"></a>
+  <a href="https://www.prepforge.duckdns.org/"><img src="docs/media/hero.png" alt="PrepForge on a laptop and a phone. Know what to study next. See how ready you are." width="100%"></a>
 </p>
 
 <h1 align="center">PrepForge</h1>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prep-forge-omega.vercel.app"><b>Open the live app</b></a> ·
+  <a href="https://www.prepforge.duckdns.org/"><b>Open the live app</b></a> ·
   <a href="#see-it-work">See it work</a> ·
   <a href="#business-model">Business model</a> ·
   <a href="#roadmap">Roadmap</a> ·
@@ -25,7 +25,7 @@
   <img alt="Early access is live" src="https://img.shields.io/badge/early_access-live-080808">
 </p>
 
-**Early access is live.** Open it on any laptop or phone and start in seconds.
+**Early access is live at [www.prepforge.duckdns.org](https://www.prepforge.duckdns.org/).** Open it on any laptop or phone and start in seconds.
 
 ## The problem
 
@@ -178,7 +178,7 @@ npm run dev        # http://localhost:5173
 | Engines | Plain TypeScript in `src/engine/`: daily plan, mastery, readiness, revision |
 | Content | Typed files in `src/content/`, loaded one subject at a time |
 | Tests | 586 unit tests (Vitest) and 33 browser tests (Playwright, axe) |
-| Hosting | Vercel, on every push to `main`. `dist/` also works on any static host; fallbacks are included for Netlify and Vercel |
+| Hosting | Vercel, on every push to `main`. Backup address: [prep-forge-omega.vercel.app](https://prep-forge-omega.vercel.app). `dist/` also works on any static host; fallbacks are included for Netlify and Vercel |
 
 The roadmap and decision log are in [`what_to_do.md`](what_to_do.md). The visual system is in [`DESIGN.md`](DESIGN.md).
 
