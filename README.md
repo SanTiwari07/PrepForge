@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.prepforge.duckdns.org/"><img src="docs/media/deck/cover.webp" alt="PrepForge. Be ready for the question you have never seen. Interview preparation for a first software job. Free to learn, anywhere." width="100%"></a>
+  <a href="https://www.prepforge.duckdns.org/"><img src="docs/media/banner.webp" alt="PrepForge. Be ready for the question you have never seen. Interview preparation for a first software job. Free to learn, anywhere." width="100%"></a>
 </p>
 
 <h1 align="center">PrepForge</h1>
