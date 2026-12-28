@@ -1,4 +1,4 @@
-// Result-set comparison for auto-graded SQL exercises. See what_to_do.md Section 8.2.3.
+// Result-set comparison for auto-graded SQL exercises. See docs/what_to_do.md Section 8.2.3.
 export type Cell = string | number | null;
 export interface ResultSet { columns: string[]; rows: Cell[][] }
 

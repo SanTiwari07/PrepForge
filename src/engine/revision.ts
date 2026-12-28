@@ -1,5 +1,5 @@
 // Spaced repetition: an SM-2 variant with forgetting-risk ordering.
-// See what_to_do.md Section 7.2.
+// See docs/what_to_do.md Section 7.2.
 import type { CardKind, ProblemOutcome, ReviewCard } from '@/store/types';
 import { addDays, daysBetween, today } from './dates';
 

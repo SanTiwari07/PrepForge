@@ -1,6 +1,6 @@
 import type { Level, Module, ModuleId } from './schema';
 
-// Lightweight metadata for every topic in the curriculum (what_to_do.md Section 8).
+// Lightweight metadata for every topic in the curriculum (docs/what_to_do.md Section 8).
 // Full content lives in per-topic files; topics without one render as "Planned".
 export interface CatalogEntry {
   id: string;

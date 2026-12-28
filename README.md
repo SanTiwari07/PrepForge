@@ -492,7 +492,7 @@ npm run dev        # http://localhost:5173
 | Tests | 586 unit tests (Vitest) and 33 browser tests (Playwright, axe) |
 | Hosting | Vercel, on every push to `main`. Backup address: [prep-forge-omega.vercel.app](https://prep-forge-omega.vercel.app). `dist/` also works on any static host; fallbacks are included for Netlify and Vercel |
 
-The roadmap and decision log are in [`what_to_do.md`](what_to_do.md). The visual system is in [`DESIGN.md`](DESIGN.md).
+The roadmap and decision log are in [`docs/what_to_do.md`](docs/what_to_do.md). The visual system is in [`docs/DESIGN.md`](docs/DESIGN.md).
 
 </details>
 

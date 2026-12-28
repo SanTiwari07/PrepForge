@@ -1,10 +1,10 @@
-// Guards the production chunk split (see chunking.ts). The eager entry (registry.ts) must not
+// Guards the production chunk split (see scripts/lib/chunking.ts). The eager entry (registry.ts) must not
 // statically reach any module that is placed in a lazy pack chunk; otherwise the eager chunk
 // and the pack chunk import each other and the deployed app crashes on load.
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { packChunkFor } from '../chunking';
+import { packChunkFor } from '../scripts/lib/chunking';
 
 function resolveImport(from: string, spec: string): string | null {
   if (!spec.startsWith('.') && !spec.startsWith('@/')) return null;

@@ -1,4 +1,4 @@
-// Evidence-based mastery, kept separate from completion. See what_to_do.md Section 7.1.
+// Evidence-based mastery, kept separate from completion. See docs/what_to_do.md Section 7.1.
 import type { Difficulty, MCQ, Problem, SqlExercise, TopicMeta } from '@/content/schema';
 import type { PersistedState, ProblemAttempt } from '@/store/types';
 

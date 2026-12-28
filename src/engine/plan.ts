@@ -1,4 +1,4 @@
-// Daily plan generator. See what_to_do.md Section 7.4. Deterministic for a given day and state.
+// Daily plan generator. See docs/what_to_do.md Section 7.4. Deterministic for a given day and state.
 import type { Difficulty, Problem, TopicMeta as Topic } from '@/content/schema';
 import type { PersistedState } from '@/store/types';
 import { dueCards } from './revision';
@@ -15,7 +15,7 @@ export interface PlanTask {
   reason: string;
 }
 
-// Recommended DSA order (what_to_do.md Section 8.1).
+// Recommended DSA order (docs/what_to_do.md Section 8.1).
 export const DSA_ORDER = [
   'dsa.complexity', 'dsa.stl-collections', 'dsa.arrays-strings', 'dsa.hashing', 'dsa.two-pointers', 'dsa.sliding-window',
   'dsa.prefix-sums', 'dsa.kadane', 'dsa.binary-search', 'dsa.stacks-queues', 'dsa.monotonic-stack-queue', 'dsa.linked-lists',

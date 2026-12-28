@@ -140,7 +140,7 @@ function PlannedTopic({ topic }: { topic: Topic }) {
   return (
     <div className="stack">
       <Callout tone="info" title="Lessons for this topic are planned">
-        This topic is part of the curriculum, but its full lesson (explanations, dry runs, MCQs and mastery test) is not written yet. It is tracked in the roadmap file <code>what_to_do.md</code>. Practice below is real and verified.
+        This topic is part of the curriculum, but its full lesson (explanations, dry runs, MCQs and mastery test) is not written yet. It is tracked in the roadmap file <code>docs/what_to_do.md</code>. Practice below is real and verified.
       </Callout>
       {topic.prerequisites.length > 0 && <p className="small">Prerequisites: {topic.prerequisites.map((p) => TOPIC_BY_ID.get(p)?.title ?? p).join(', ')}</p>}
       {topic.problemIds.length > 0 && <p className="small">{topic.problemIds.length} verified practice items are available in the Practice tab, each with pattern-level coaching.</p>}

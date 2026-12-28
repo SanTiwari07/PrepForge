@@ -1,4 +1,4 @@
-// Content contracts. See what_to_do.md Section 6. IDs are stable forever.
+// Content contracts. See docs/what_to_do.md Section 6. IDs are stable forever.
 
 export type ModuleId =
   | 'dsa' | 'sql' | 'dbms' | 'oop-cpp' | 'oop-java' | 'cn' | 'os'
@@ -196,7 +196,7 @@ export interface SqlExercise {
   verification: 'verified-sqlite' | 'verified-mysql' | 'needs-validation';
 }
 
-// Content is split for loading (what_to_do.md B13): this lightweight metadata ships in the main
+// Content is split for loading (docs/what_to_do.md B13): this lightweight metadata ships in the main
 // bundle via src/content/index.generated.ts; full lessons, MCQs and walkthroughs load per module.
 export interface TopicMeta extends Omit<Topic, 'sections' | 'interviewQuestions' | 'revision' | 'resources' | 'recognition'> {
   sectionIds: string[];

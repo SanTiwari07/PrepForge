@@ -2,7 +2,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { fileURLToPath, URL } from 'node:url';
-import { packChunkFor } from './chunking';
+import { packChunkFor } from './scripts/lib/chunking';
 
 export default defineConfig({
   plugins: [react()],

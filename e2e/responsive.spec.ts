@@ -1,4 +1,4 @@
-// Visual pass (what_to_do.md Section 14): key screens at 7 widths. Each must render without
+// Visual pass (docs/what_to_do.md Section 14): key screens at 7 widths. Each must render without
 // errors or horizontal overflow; screenshots land in test-results/screens for review.
 import { expect, test } from '@playwright/test';
 import { noHorizontalOverflow, onboard, trackErrors } from './helpers';

@@ -1,4 +1,4 @@
-// Core flows from what_to_do.md Section 14, run against the production build.
+// Core flows from docs/what_to_do.md Section 14, run against the production build.
 import { expect, test } from '@playwright/test';
 import { MCQ_BY_ID } from '../src/content/all';
 import { onboard, readState, trackErrors } from './helpers';

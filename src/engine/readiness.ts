@@ -1,4 +1,4 @@
-// Transparent placement-readiness model. See what_to_do.md Section 7.3.
+// Transparent placement-readiness model. See docs/what_to_do.md Section 7.3.
 // Scores summarise preparation evidence; they never predict hiring outcomes.
 import type { MCQ, ModuleId, Problem } from '@/content/schema';
 

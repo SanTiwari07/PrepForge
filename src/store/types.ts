@@ -1,4 +1,4 @@
-// Persisted user data. See what_to_do.md Section 6.2. Bump STORE_VERSION and add a
+// Persisted user data. See docs/what_to_do.md Section 6.2. Bump STORE_VERSION and add a
 // migration in store.ts when changing shapes.
 
 export const STORE_VERSION = 1;

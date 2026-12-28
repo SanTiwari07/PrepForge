@@ -1,20 +1,25 @@
+# Dependencies and build output
 node_modules/
 dist/
+*.tsbuildinfo
+
+# Test output
 coverage/
 playwright-report/
 test-results/
+
+# Secrets
 .env
 .env.*
 !.env.example
+
+# Local only: pitch decks and business documents, scratch scripts
+/business/
+scripts/_*
+
+# Logs, OS and editor files
 *.log
 .DS_Store
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
-
-# Local secrets
-.env.local
-*.tsbuildinfo
-test-results/
-playwright-report/
-scripts/_*
