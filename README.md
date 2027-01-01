@@ -503,3 +503,7 @@ The roadmap and decision log are in [`docs/what_to_do.md`](docs/what_to_do.md). 
 **Open-source libraries:** React, React Router, Zustand, sql.js (SQLite), highlight.js, marked, Lucide icons, Vite, Vitest, Playwright and axe-core.
 
 PrepForge is independent and is not affiliated with the companies or sites it mentions.
+
+## Licence
+
+© 2026 Sanskar Tiwari. All rights reserved. You may view this project, but you need my written permission to use any part of it. See [LICENSE](LICENSE).
