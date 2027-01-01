@@ -22,7 +22,7 @@
   <a href="#built-for-every-country">Worldwide</a> ·
   <a href="#business-model">Business model</a> ·
   <a href="#roadmap">Roadmap</a> ·
-  <a href="#run-it-yourself">Run it yourself</a>
+  <a href="#how-it-is-built">How it is built</a>
 </p>
 
 | 180 | 1,235 | 417 | 120 | 125 |
@@ -451,36 +451,10 @@ The first two exist in the product today. The other two must be earned.
 
 </details>
 
-## Run it yourself
-
-You need Node.js and npm.
-
-```bash
-git clone https://github.com/SanTiwari07/PrepForge.git
-cd PrepForge
-npm install
-npm run dev        # http://localhost:5173
-```
+## How it is built
 
 <details>
-<summary><b>All commands</b></summary>
-
-| Command | What it does |
-|---|---|
-| `npm run build` | Type-check and build the static site into `dist/` |
-| `npm run preview` | Serve the production build locally |
-| `npm test` | Unit, content and SQL-execution tests (Vitest) |
-| `npm run typecheck` / `npm run lint` | TypeScript and ESLint |
-| `npm run test:e2e` | Build, then run the browser, screen-size and accessibility tests in your installed Chrome |
-| `npm run verify:code` | Compile every C++/Java snippet and run the code-output questions. Needs `g++` and `javac`; on Windows, samples needing threads or POSIX headers use `g++` inside WSL |
-| `npm run check:links` | Check every external link |
-| `npm run build:index` | Rebuild the content index after editing content. Also runs before `npm run build`; a test fails if it is stale |
-| `npm run build:problems` | Rebuild the problem bank from `research/dsa-problems.verified.json` |
-
-</details>
-
-<details>
-<summary><b>How it is built</b></summary>
+<summary><b>Technology and hosting</b></summary>
 
 | Part | Choice |
 |---|---|
